@@ -1,0 +1,51 @@
+# mkdocs serve
+
+site_name: MAS Airgap Collection
+site_url: https://ibm-mas.github.io/ansible-airgap
+
+repo_name: GitHub
+repo_url: https://github.com/ibm-mas/ansible-airgap
+edit_uri: blob/master/docs/
+
+nav:
+  - 'Home': index.md
+  - 'Changes': changes.md
+  - 'Roles':
+    - 'install_digest_cm': roles/install_digest_cm.md
+    - 'mirror_case_prepare': roles/mirror_case_prepare.md
+    - 'mirror_extras_prepare': roles/mirror_extras_prepare.md
+    - 'mirror_images': roles/mirror_images.md
+    - 'ocp_contentsourcepolicy': roles/ocp_contentsourcepolicy.md
+    - 'ocp_operators_mirror': roles/ocp_operators_mirror.md
+    - 'ocp_release_mirror': roles/ocp_release_mirror.md
+    - 'registry': roles/registry.md
+    - 'simulate_network': roles/simulate_network.md
+
+theme:
+  name: readthedocs
+  highlightjs: true
+  hljs_languages:
+    - yaml
+  prev_next_buttons_location: none
+extra_css:
+  - extra.css
+markdown_extensions:
+  - toc:
+      permalink: 
+  - admonition
+  # Add this to support expandable sections
+  #- pymdownx.details
+
+# https://squidfunk.github.io/mkdocs-material/extensions/admonition/
+# Note
+# Abstract
+# Info
+# Tip
+# Success
+# Question
+# Warning
+# Failure
+# Danger
+# Bug
+# Example
+# Quote
